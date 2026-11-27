@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero-Upload Browser Web Architecture &amp; Engineering Specs — Rocky Yang</title>
+<meta name="description" content="Open architecture notes on running GIF89a frame compositing, WebCodecs media export, BFS word graphs, orthographic 3D scaling, and deterministic puzzle solvers without backend servers.">
+<style>
+  body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f172a;line-height:1.7}
+  header{background:#0f172a;color:#f8fafc;padding:42px 20px}
+  .wrap{max-width:920px;margin:0 auto}
+  h1{margin:0 0 10px;font-size:2rem}
+  header p{color:#cbd5e1;margin:0;max-width:700px}
+  main{padding:36px 20px 80px}
+  article{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px 24px;margin-bottom:20px}
+  h2{margin:0 0 8px;font-size:1.2rem}
+  a{color:#0369a1;font-weight:600;text-decoration:none}
+  a:hover{text-decoration:underline}
+  .meta{font-size:.86rem;color:#64748b;margin-bottom:10px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Zero-Upload Browser Engineering Specifications</h1>
+  <p>Architectural blueprints and production design trade-offs for client-side media studios and deterministic browser puzzle engines.</p>
+</div></header>
+<main class="wrap">
+  <article>
+    <h2>1. Client-Side GIF89a Disposal &amp; Scoped Cutout Pipeline</h2>
+    <div class="meta">Production App: <a href="https://offlinegifeditor.com/">Offline GIF Editor</a> · Routes: <a href="https://offlinegifeditor.com/merge-gifs">Merge GIFs</a>, <a href="https://offlinegifeditor.com/webp-to-gif">WebP to GIF</a>, <a href="https://offlinegifeditor.com/gif-to-mp4">GIF to MP4</a></div>
+    <p>Maintains GIF89a Graphic Control Extension disposal semantics across frame edits, flood-fill alpha cutouts, and scoped filmstrip visual FX ranges without requiring COOP/COEP headers or remote FFmpeg workers.</p>
+  </article>
+  <article>
+    <h2>2. Deterministic Web Audio FFT &amp; WebCodecs 5-Format Video Export</h2>
+    <div class="meta">Production App: <a href="https://audiovisualizeronline.com/">Audio Visualizer Online</a></div>
+    <p>Decodes audio buffers offline and steps deterministic FFT frames through Canvas 2D and WebGL visualizers into browser-native WebCodecs muxers for MP4, WebM, MOV, GIF, and transparent video export.</p>
+  </article>
+  <article>
+    <h2>3. Beat-Synced Vocal Cadence &amp; Lip-Sync Orchestration</h2>
+    <div class="meta">Production App: <a href="https://makemerap.com/">MakeMeRap</a></div>
+    <p>Coordinates audio-first bar timing, lyric cadence structure, and asynchronous GPU video synthesis with idempotent edge worker state machines.</p>
+  </article>
+  <article>
+    <h2>4. Wildcard-Bucket Bidirectional BFS Over a 52,068-Word Lexicon</h2>
+    <div class="meta">Production App: <a href="https://getwordladder.com/">Get Word Ladder</a> · Solver: <a href="https://getwordladder.com/solver">Word Ladder Solver</a></div>
+    <p>Splits ENABLE2K dictionaries across lazy chunks to power daily 4-letter and 5-letter ladders, 79,648-word Word Chain graphs, exact 3–8 move search, and CC0 classroom worksheets.</p>
+  </article>
+  <article>
+    <h2>5. Logarithmic Metric Scaling &amp; Equal-Area Relief Projection</h2>
+    <div class="meta">Production App: <a href="https://playsizecomparison.com/">Play Size Comparison</a></div>
+    <p>Pairs 269 orthographic 3D scale models with 84 Lambert Azimuthal Equal-Area geographic reliefs and offline 1200&times;630 Canvas PNG comparison card rendering in a 61 KB core script.</p>
+  </article>
+  <article>
+    <h2>6. Normalized 365-Species Taxonomy &amp; Bioacoustic Deduction</h2>
+    <div class="meta">Production App: <a href="https://guesstheanimalgame.com/">Guess The Animal Game</a></div>
+    <p>Externalizes a full Linnaean taxonomic tree, 730 focal-cropped portraits, and 163 real wildlife and bird call recordings behind a sub-60 KB client runtime.</p>
+  </article>
+  <article>
+    <h2>7. Human-Logic Constraint Solvers for 24 Browser Puzzles</h2>
+    <div class="meta">Production App: <a href="https://puzzlefern.com/">Puzzle Fern</a> · Featured: <a href="https://puzzlefern.com/nonogram-solver/">Nonogram Solver</a>, <a href="https://puzzlefern.com/hashi/">Hashi Bridges</a></div>
+    <p>Combines deterministic line propagation, GF(2) linear algebra for Lights Out, and backtracking verification to guarantee unique solutions across 24 daily puzzles with zero remote font requests.</p>
+  </article>
+</main>
+</body>
+</html>
