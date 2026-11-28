@@ -9,3 +9,5 @@ Open technical reference for seven browser-native applications engineered around
 - [Guess the Animal Game](https://guesstheanimalgame.com/) — 365-species wildlife taxonomy & 163 real animal calls deduction game.
 - [Play Size Comparison](https://playsizecomparison.com/) — True-scale 3D visual estimation game with 269 orthographic models and equal-area reliefs.
 - [Get Word Ladder](https://getwordladder.com/) — 4- & 5-letter Word Ladder, 79,648-word Word Chain, and exact-move BFS solver.
+
+- **[Play Color by Number](https://playcolorbynumber.com/)** — 100% browser-local dual-engine (Pixel Grid + Smooth Shared-Arc Vector) color-by-number studio, zero-upload OKLab photo converter, K–5 classroom math worksheets, and pure-JS vector PDF 1.4 printable generator.
